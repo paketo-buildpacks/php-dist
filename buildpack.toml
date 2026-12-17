@@ -20,102 +20,6 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:228bf73df247b11a746db89edfdf5df50bafcc54d82d6ecb43440cbf9d9ee2b2"
-    cpe = "cpe:2.3:a:php:php:8.3.36:*:*:*:*:*:*:*"
-    deprecation_date = "2026-11-23T00:00:00Z"
-    id = "php"
-    licenses = ["PHP-3.0", "PHP-3.01"]
-    name = "PHP"
-    os = "linux"
-    purl = "pkg:generic/php@8.3.36?checksum=c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source-checksum = "sha256:c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53"
-    stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/php/php_8.3.36_linux_amd64_jammy_228bf73d.tgz"
-    version = "8.3.36"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:ffbe60f9759841e14a58ea5c1049193e4801e64773acf8c7f56fdf16a0843a9b"
-    cpe = "cpe:2.3:a:php:php:8.3.36:*:*:*:*:*:*:*"
-    deprecation_date = "2026-11-23T00:00:00Z"
-    id = "php"
-    licenses = ["PHP-3.0", "PHP-3.01"]
-    name = "PHP"
-    os = "linux"
-    purl = "pkg:generic/php@8.3.36?checksum=c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source-checksum = "sha256:c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53"
-    stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/php/php_8.3.36_linux_arm64_jammy_ffbe60f9.tgz"
-    version = "8.3.36"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
-    checksum = "sha256:d8788ad77d540c508b00f5d62215dc0450e145e4ba75998a1087e0a455463371"
-    cpe = "cpe:2.3:a:php:php:8.3.36:*:*:*:*:*:*:*"
-    deprecation_date = "2026-11-23T00:00:00Z"
-    id = "php"
-    licenses = ["PHP-3.0", "PHP-3.01"]
-    name = "PHP"
-    os = "linux"
-    purl = "pkg:generic/php@8.3.36?checksum=c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source-checksum = "sha256:c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53"
-    stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/php/php_8.3.36_linux_amd64_noble_d8788ad7.tgz"
-    version = "8.3.36"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:ac876e24aca62c819a35216ad80755c91f40d6482f9007681c757637dea14cc4"
-    cpe = "cpe:2.3:a:php:php:8.3.36:*:*:*:*:*:*:*"
-    deprecation_date = "2026-11-23T00:00:00Z"
-    id = "php"
-    licenses = ["PHP-3.0", "PHP-3.01"]
-    name = "PHP"
-    os = "linux"
-    purl = "pkg:generic/php@8.3.36?checksum=c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source-checksum = "sha256:c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53"
-    stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/php/php_8.3.36_linux_arm64_noble_ac876e24.tgz"
-    version = "8.3.36"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
-    checksum = "sha256:6cbf278e5fd15fafa752728e70ab023fae022da0aec5c664ba2e77193f076ba0"
-    cpe = "cpe:2.3:a:php:php:8.3.36:*:*:*:*:*:*:*"
-    deprecation_date = "2026-11-23T00:00:00Z"
-    id = "php"
-    licenses = ["PHP-3.0", "PHP-3.01"]
-    name = "PHP"
-    os = "linux"
-    purl = "pkg:generic/php@8.3.36?checksum=c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source-checksum = "sha256:c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53"
-    stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/php/php_8.3.36_linux_amd64_resolute_6cbf278e.tgz"
-    version = "8.3.36"
-
-  [[metadata.dependencies]]
-    arch = "arm64"
-    checksum = "sha256:19279a2e94039655c3e1d9f864b6949496907069df53d5f17a8202ecb00e1659"
-    cpe = "cpe:2.3:a:php:php:8.3.36:*:*:*:*:*:*:*"
-    deprecation_date = "2026-11-23T00:00:00Z"
-    id = "php"
-    licenses = ["PHP-3.0", "PHP-3.01"]
-    name = "PHP"
-    os = "linux"
-    purl = "pkg:generic/php@8.3.36?checksum=c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.36.tar.gz"
-    source-checksum = "sha256:c93f3441f87f6ab156bef4432db215d7e61ca2c0183bb3a2aa28d9886ab59f53"
-    stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/php/php_8.3.36_linux_arm64_resolute_19279a2e.tgz"
-    version = "8.3.36"
-
-  [[metadata.dependencies]]
-    arch = "amd64"
     checksum = "sha256:5cde1d2790597be1549a0b396688daf5c30089d5f47b6f5fb9494dfe4e0487e2"
     cpe = "cpe:2.3:a:php:php:8.3.37:*:*:*:*:*:*:*"
     deprecation_date = "2026-11-23T00:00:00Z"
@@ -212,99 +116,99 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:0ae61366cdb43417b69ded0a94fc130cefb3b5ad230aa1a76ee0def993d6a99f"
-    cpe = "cpe:2.3:a:php:php:8.4.27:*:*:*:*:*:*:*"
-    deprecation_date = "2027-11-21T00:00:00Z"
+    checksum = "sha256:fefeb331f4a6e8b9cb09340f5ccb4b7ddf6d10109b4e1e39877759348897cc19"
+    cpe = "cpe:2.3:a:php:php:8.3.38:*:*:*:*:*:*:*"
+    deprecation_date = "2026-11-23T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.4.27?checksum=5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source-checksum = "sha256:5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f"
+    purl = "pkg:generic/php@8.3.38?checksum=ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source-checksum = "sha256:ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/php/php_8.4.27_linux_amd64_jammy_0ae61366.tgz"
-    version = "8.4.27"
+    uri = "https://artifacts.paketo.io/php/php_8.3.38_linux_amd64_jammy_fefeb331.tgz"
+    version = "8.3.38"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:926229a7fbb3961bd84318602f55b0487a19a841c90ebd5be40d8b04f0f49bd9"
-    cpe = "cpe:2.3:a:php:php:8.4.27:*:*:*:*:*:*:*"
-    deprecation_date = "2027-11-21T00:00:00Z"
+    checksum = "sha256:53c3e3e78e8b770fd9e21de411b49d0b91b0219b51a5a046206f0c4d3d0c24a1"
+    cpe = "cpe:2.3:a:php:php:8.3.38:*:*:*:*:*:*:*"
+    deprecation_date = "2026-11-23T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.4.27?checksum=5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source-checksum = "sha256:5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f"
+    purl = "pkg:generic/php@8.3.38?checksum=ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source-checksum = "sha256:ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/php/php_8.4.27_linux_arm64_jammy_926229a7.tgz"
-    version = "8.4.27"
+    uri = "https://artifacts.paketo.io/php/php_8.3.38_linux_arm64_jammy_53c3e3e7.tgz"
+    version = "8.3.38"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:9add7342d75f33bfa65e5484bcd7cf8c26fcaab5a3d5df3de07f856ae51b459e"
-    cpe = "cpe:2.3:a:php:php:8.4.27:*:*:*:*:*:*:*"
-    deprecation_date = "2027-11-21T00:00:00Z"
+    checksum = "sha256:f58ea78025b528f3fa14d0100090ba1a31a71d4be3d1b55209d5f593db82d058"
+    cpe = "cpe:2.3:a:php:php:8.3.38:*:*:*:*:*:*:*"
+    deprecation_date = "2026-11-23T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.4.27?checksum=5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source-checksum = "sha256:5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f"
+    purl = "pkg:generic/php@8.3.38?checksum=ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source-checksum = "sha256:ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/php/php_8.4.27_linux_amd64_noble_9add7342.tgz"
-    version = "8.4.27"
+    uri = "https://artifacts.paketo.io/php/php_8.3.38_linux_amd64_noble_f58ea780.tgz"
+    version = "8.3.38"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:129253ce4fbad96787082486cde2f6093c8731da789ee5070ebc0c0594ab8455"
-    cpe = "cpe:2.3:a:php:php:8.4.27:*:*:*:*:*:*:*"
-    deprecation_date = "2027-11-21T00:00:00Z"
+    checksum = "sha256:1e3faea11c30b3de418fc4b38d5b22be2df8157b26af86b10fee2ccae32ef775"
+    cpe = "cpe:2.3:a:php:php:8.3.38:*:*:*:*:*:*:*"
+    deprecation_date = "2026-11-23T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.4.27?checksum=5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source-checksum = "sha256:5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f"
+    purl = "pkg:generic/php@8.3.38?checksum=ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source-checksum = "sha256:ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/php/php_8.4.27_linux_arm64_noble_129253ce.tgz"
-    version = "8.4.27"
+    uri = "https://artifacts.paketo.io/php/php_8.3.38_linux_arm64_noble_1e3faea1.tgz"
+    version = "8.3.38"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:35ce18a9043c79bec6608aea6f3a28e26bd3f83c17e521397a5b5c031773d6c9"
-    cpe = "cpe:2.3:a:php:php:8.4.27:*:*:*:*:*:*:*"
-    deprecation_date = "2027-11-21T00:00:00Z"
+    checksum = "sha256:1f0ef243e7d59838f9b7c47890b2f5b0632b7f4dcc98ab844aa9f764d245b070"
+    cpe = "cpe:2.3:a:php:php:8.3.38:*:*:*:*:*:*:*"
+    deprecation_date = "2026-11-23T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.4.27?checksum=5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source-checksum = "sha256:5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f"
+    purl = "pkg:generic/php@8.3.38?checksum=ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source-checksum = "sha256:ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e"
     stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/php/php_8.4.27_linux_amd64_resolute_35ce18a9.tgz"
-    version = "8.4.27"
+    uri = "https://artifacts.paketo.io/php/php_8.3.38_linux_amd64_resolute_1f0ef243.tgz"
+    version = "8.3.38"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:ba5cea7a383472a1d20a9872c2d0377d2f7db043e7f23de1b1a226ee373c5a96"
-    cpe = "cpe:2.3:a:php:php:8.4.27:*:*:*:*:*:*:*"
-    deprecation_date = "2027-11-21T00:00:00Z"
+    checksum = "sha256:157d7d96b7b617084ee6d40f8cbe91690d6fbb52230f4bab1eca6b0bbe423728"
+    cpe = "cpe:2.3:a:php:php:8.3.38:*:*:*:*:*:*:*"
+    deprecation_date = "2026-11-23T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.4.27?checksum=5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.27.tar.gz"
-    source-checksum = "sha256:5bafed9994c1a49796b25b5f61c22c9183bfe046b6acc7b363842d03c77f972f"
+    purl = "pkg:generic/php@8.3.38?checksum=ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.3.38.tar.gz"
+    source-checksum = "sha256:ca6f298ed88d636d0e5ae32e48d4676f9046ef1d1b7acdea8384a92a1e789c2e"
     stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/php/php_8.4.27_linux_arm64_resolute_ba5cea7a.tgz"
-    version = "8.4.27"
+    uri = "https://artifacts.paketo.io/php/php_8.3.38_linux_arm64_resolute_157d7d96.tgz"
+    version = "8.3.38"
 
   [[metadata.dependencies]]
     arch = "amd64"
@@ -404,99 +308,99 @@ api = "0.7"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:2b77a6b43fd43bb17ffe8e2da8ec00d13dd22b15e35f19ed37fdcf8709729b7f"
-    cpe = "cpe:2.3:a:php:php:8.5.12:*:*:*:*:*:*:*"
-    deprecation_date = "2028-11-20T00:00:00Z"
+    checksum = "sha256:2acbcbc5a01eca35fb93ed60df023484ac35c386238d8e52556836f5784016d2"
+    cpe = "cpe:2.3:a:php:php:8.4.29:*:*:*:*:*:*:*"
+    deprecation_date = "2027-11-21T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.5.12?checksum=81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source-checksum = "sha256:81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525"
+    purl = "pkg:generic/php@8.4.29?checksum=af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source-checksum = "sha256:af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/php/php_8.5.12_linux_amd64_jammy_2b77a6b4.tgz"
-    version = "8.5.12"
+    uri = "https://artifacts.paketo.io/php/php_8.4.29_linux_amd64_jammy_2acbcbc5.tgz"
+    version = "8.4.29"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:010218505cd62f03b0d707710f094948982a551ac8bd646591a04b8390377227"
-    cpe = "cpe:2.3:a:php:php:8.5.12:*:*:*:*:*:*:*"
-    deprecation_date = "2028-11-20T00:00:00Z"
+    checksum = "sha256:c26faae198ef0e0eacd4298e7c0f24891db59307b4970850965aa2daeceec44b"
+    cpe = "cpe:2.3:a:php:php:8.4.29:*:*:*:*:*:*:*"
+    deprecation_date = "2027-11-21T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.5.12?checksum=81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source-checksum = "sha256:81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525"
+    purl = "pkg:generic/php@8.4.29?checksum=af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source-checksum = "sha256:af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a"
     stacks = ["io.buildpacks.stacks.jammy"]
-    uri = "https://artifacts.paketo.io/php/php_8.5.12_linux_arm64_jammy_01021850.tgz"
-    version = "8.5.12"
+    uri = "https://artifacts.paketo.io/php/php_8.4.29_linux_arm64_jammy_c26faae1.tgz"
+    version = "8.4.29"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:b7435712e36481c178ece4de25274d2390b6010336a3fac8be650efbe48eac00"
-    cpe = "cpe:2.3:a:php:php:8.5.12:*:*:*:*:*:*:*"
-    deprecation_date = "2028-11-20T00:00:00Z"
+    checksum = "sha256:b63082b3acf05c2d4157efd6d9b78d657e616941fbb0ec372c06eacfad2e06d0"
+    cpe = "cpe:2.3:a:php:php:8.4.29:*:*:*:*:*:*:*"
+    deprecation_date = "2027-11-21T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.5.12?checksum=81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source-checksum = "sha256:81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525"
+    purl = "pkg:generic/php@8.4.29?checksum=af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source-checksum = "sha256:af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/php/php_8.5.12_linux_amd64_noble_b7435712.tgz"
-    version = "8.5.12"
+    uri = "https://artifacts.paketo.io/php/php_8.4.29_linux_amd64_noble_b63082b3.tgz"
+    version = "8.4.29"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:5c91cb8fe50b1e85a0f84d3584198979b99be7707b65433070eaab41306e9e15"
-    cpe = "cpe:2.3:a:php:php:8.5.12:*:*:*:*:*:*:*"
-    deprecation_date = "2028-11-20T00:00:00Z"
+    checksum = "sha256:777e5451c48f4c05e7978a896c752a78c7610b72551a5570832d9596ca011c4d"
+    cpe = "cpe:2.3:a:php:php:8.4.29:*:*:*:*:*:*:*"
+    deprecation_date = "2027-11-21T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.5.12?checksum=81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source-checksum = "sha256:81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525"
+    purl = "pkg:generic/php@8.4.29?checksum=af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source-checksum = "sha256:af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a"
     stacks = ["io.buildpacks.stacks.noble"]
-    uri = "https://artifacts.paketo.io/php/php_8.5.12_linux_arm64_noble_5c91cb8f.tgz"
-    version = "8.5.12"
+    uri = "https://artifacts.paketo.io/php/php_8.4.29_linux_arm64_noble_777e5451.tgz"
+    version = "8.4.29"
 
   [[metadata.dependencies]]
     arch = "amd64"
-    checksum = "sha256:fe7509e77d7fae04e9ef2d53d02ccc05de6aae08b58a5c0e369ea09a7302e040"
-    cpe = "cpe:2.3:a:php:php:8.5.12:*:*:*:*:*:*:*"
-    deprecation_date = "2028-11-20T00:00:00Z"
+    checksum = "sha256:33a8c4fbce3d4a35b0dbbf4b6c2926a651c131f7d58cad79d0db03415b7014cf"
+    cpe = "cpe:2.3:a:php:php:8.4.29:*:*:*:*:*:*:*"
+    deprecation_date = "2027-11-21T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.5.12?checksum=81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source-checksum = "sha256:81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525"
+    purl = "pkg:generic/php@8.4.29?checksum=af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source-checksum = "sha256:af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a"
     stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/php/php_8.5.12_linux_amd64_resolute_fe7509e7.tgz"
-    version = "8.5.12"
+    uri = "https://artifacts.paketo.io/php/php_8.4.29_linux_amd64_resolute_33a8c4fb.tgz"
+    version = "8.4.29"
 
   [[metadata.dependencies]]
     arch = "arm64"
-    checksum = "sha256:4f539b6523c44a9d59ac07e5f030ec1fcd14f401981636d93c00b1a09045e0ff"
-    cpe = "cpe:2.3:a:php:php:8.5.12:*:*:*:*:*:*:*"
-    deprecation_date = "2028-11-20T00:00:00Z"
+    checksum = "sha256:f03c71b7d1859f50460bc63b8f4037bd1a9fbbd4b9f217cdf97cbaa282d434b2"
+    cpe = "cpe:2.3:a:php:php:8.4.29:*:*:*:*:*:*:*"
+    deprecation_date = "2027-11-21T00:00:00Z"
     id = "php"
     licenses = ["PHP-3.0", "PHP-3.01"]
     name = "PHP"
     os = "linux"
-    purl = "pkg:generic/php@8.5.12?checksum=81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.12.tar.gz"
-    source-checksum = "sha256:81a0f450349e84b08eb43faa85f8a4c835684f3cc1c50471775d1317a046c525"
+    purl = "pkg:generic/php@8.4.29?checksum=af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.4.29.tar.gz"
+    source-checksum = "sha256:af98d3953944696a41a2264fbea8551170ebbcc933527dc846d93ff17849097a"
     stacks = ["io.buildpacks.stacks.resolute"]
-    uri = "https://artifacts.paketo.io/php/php_8.5.12_linux_arm64_resolute_4f539b65.tgz"
-    version = "8.5.12"
+    uri = "https://artifacts.paketo.io/php/php_8.4.29_linux_arm64_resolute_f03c71b7.tgz"
+    version = "8.4.29"
 
   [[metadata.dependencies]]
     arch = "amd64"
@@ -593,6 +497,102 @@ api = "0.7"
     stacks = ["io.buildpacks.stacks.resolute"]
     uri = "https://artifacts.paketo.io/php/php_8.5.13_linux_arm64_resolute_24e482dd.tgz"
     version = "8.5.13"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:de7e4d41e6f504d9e7085d34fc9864a1f0af081bbe919a83a77c660ed0bd2a29"
+    cpe = "cpe:2.3:a:php:php:8.5.14:*:*:*:*:*:*:*"
+    deprecation_date = "2028-11-20T00:00:00Z"
+    id = "php"
+    licenses = ["PHP-3.0", "PHP-3.01"]
+    name = "PHP"
+    os = "linux"
+    purl = "pkg:generic/php@8.5.14?checksum=d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source-checksum = "sha256:d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/php/php_8.5.14_linux_amd64_jammy_de7e4d41.tgz"
+    version = "8.5.14"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:aeff0e847d2af09babe3d1ae199c4f4a910818d8cf5a22e7211168a0d62e06b0"
+    cpe = "cpe:2.3:a:php:php:8.5.14:*:*:*:*:*:*:*"
+    deprecation_date = "2028-11-20T00:00:00Z"
+    id = "php"
+    licenses = ["PHP-3.0", "PHP-3.01"]
+    name = "PHP"
+    os = "linux"
+    purl = "pkg:generic/php@8.5.14?checksum=d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source-checksum = "sha256:d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1"
+    stacks = ["io.buildpacks.stacks.jammy"]
+    uri = "https://artifacts.paketo.io/php/php_8.5.14_linux_arm64_jammy_aeff0e84.tgz"
+    version = "8.5.14"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:35d5311d869463a0f10b42c01de022393db0360358debcb5c51c1ba3eb460a9c"
+    cpe = "cpe:2.3:a:php:php:8.5.14:*:*:*:*:*:*:*"
+    deprecation_date = "2028-11-20T00:00:00Z"
+    id = "php"
+    licenses = ["PHP-3.0", "PHP-3.01"]
+    name = "PHP"
+    os = "linux"
+    purl = "pkg:generic/php@8.5.14?checksum=d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source-checksum = "sha256:d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/php/php_8.5.14_linux_amd64_noble_35d5311d.tgz"
+    version = "8.5.14"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:83e9a3576723b6ed9b32becf163a9187069db281064c01a224bda28833647650"
+    cpe = "cpe:2.3:a:php:php:8.5.14:*:*:*:*:*:*:*"
+    deprecation_date = "2028-11-20T00:00:00Z"
+    id = "php"
+    licenses = ["PHP-3.0", "PHP-3.01"]
+    name = "PHP"
+    os = "linux"
+    purl = "pkg:generic/php@8.5.14?checksum=d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source-checksum = "sha256:d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1"
+    stacks = ["io.buildpacks.stacks.noble"]
+    uri = "https://artifacts.paketo.io/php/php_8.5.14_linux_arm64_noble_83e9a357.tgz"
+    version = "8.5.14"
+
+  [[metadata.dependencies]]
+    arch = "amd64"
+    checksum = "sha256:db5e6e36004c335b5a82d0bae73b4effceb27561e4a3d64244eb9b7122606bfb"
+    cpe = "cpe:2.3:a:php:php:8.5.14:*:*:*:*:*:*:*"
+    deprecation_date = "2028-11-20T00:00:00Z"
+    id = "php"
+    licenses = ["PHP-3.0", "PHP-3.01"]
+    name = "PHP"
+    os = "linux"
+    purl = "pkg:generic/php@8.5.14?checksum=d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source-checksum = "sha256:d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/php/php_8.5.14_linux_amd64_resolute_db5e6e36.tgz"
+    version = "8.5.14"
+
+  [[metadata.dependencies]]
+    arch = "arm64"
+    checksum = "sha256:20548264c83e470029e3f3ecf432801039e65a90e6199b18ee27e4940e435af3"
+    cpe = "cpe:2.3:a:php:php:8.5.14:*:*:*:*:*:*:*"
+    deprecation_date = "2028-11-20T00:00:00Z"
+    id = "php"
+    licenses = ["PHP-3.0", "PHP-3.01"]
+    name = "PHP"
+    os = "linux"
+    purl = "pkg:generic/php@8.5.14?checksum=d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1&download_url=https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source = "https://github.com/php/web-php-distributions/raw/master/php-8.5.14.tar.gz"
+    source-checksum = "sha256:d8dc44125cc86137dbd5d8fa15852ecf319705c07d67ee8068656ee385742ca1"
+    stacks = ["io.buildpacks.stacks.resolute"]
+    uri = "https://artifacts.paketo.io/php/php_8.5.14_linux_arm64_resolute_20548264.tgz"
+    version = "8.5.14"
 
   [[metadata.dependency-constraints]]
     constraint = "8.3.*"
