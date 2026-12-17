@@ -113,10 +113,15 @@ func maybeRefreshLocalPHPReleases() error {
 		return fmt.Errorf("could not create php releases directory %s: %w", localDir, err)
 	}
 
+	// php.net's CDN caches each URL for up to 30 days and would hide releases
+	// published since then, so make the URLs unique.
+	cacheBuster := fmt.Sprintf("&t=%d", time.Now().Unix())
+
 	webClient := NewWebClient()
-	body, err := webClient.Get(phpNetReleasesURL)
+	releasesURL := phpNetReleasesURL + cacheBuster
+	body, err := webClient.Get(releasesURL)
 	if err != nil {
-		return fmt.Errorf("could not fetch %s: %w", phpNetReleasesURL, err)
+		return fmt.Errorf("could not fetch %s: %w", releasesURL, err)
 	}
 
 	if err := os.WriteFile(filepath.Join(localDir, "releases.json"), body, 0644); err != nil {
@@ -129,7 +134,7 @@ func maybeRefreshLocalPHPReleases() error {
 	}
 
 	for line := range phpLines {
-		lineURL := fmt.Sprintf("%s&version=%s&max=1000", phpNetReleasesURL, url.QueryEscape(line))
+		lineURL := fmt.Sprintf("%s&version=%s&max=1000%s", phpNetReleasesURL, url.QueryEscape(line), cacheBuster)
 		lineBody, err := webClient.Get(lineURL)
 		if err != nil {
 			return fmt.Errorf("could not fetch %s: %w", lineURL, err)
